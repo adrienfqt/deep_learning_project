@@ -1,0 +1,53 @@
+# Dataset (ne pas versionner)
+*.csv
+*.tsv
+data/
+
+# Modèles sauvegardés (binaires lourds, non versionnés)
+models/*
+!models/.gitkeep
+*.joblib
+*.pkl
+*.keras
+*.h5
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+venv/
+venv_gpu/
+env/
+.conda/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+runs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NLTK data
+nltk_data/
