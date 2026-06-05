@@ -99,23 +99,6 @@ streamlit run app.py
 > Les seuils de classification ont été optimisés sur le jeu de validation (F1 maximum).
 > L'AUC élevée sur tous les modèles montre une excellente discrimination ham/spam.
 
-## 🤖 Transparence IA
-
-Ce projet a été développé avec l'assistance de **Claude (Anthropic)** pour :
-- La génération du squelette de code et des modules Python
-- La structuration du notebook Jupyter
-- La rédaction du README et des commentaires
-
-**Limites rencontrées :**
-- Les modèles Transformer nécessitent un GPU pour un entraînement rapide
-- Le dataset est relativement petit (5 572 exemples), limitant la démonstration du Transfer Learning
-- La recherche exhaustive d'hyperparamètres est coûteuse en temps sur CPU
-
-**Vérification humaine :**
-- Toute la logique ML/DL a été vérifiée et validée
-- Les résultats ont été interprétés et analysés manuellement
-- Les choix d'architecture sont justifiés dans le notebook
-
 ## 📝 Labels Git
 
 | Label | Contenu |
